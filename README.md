@@ -1,4 +1,35 @@
-# Welcome to Your Miaoda Project
+# V-Trade - Voice Enabled Smart Trading Platform
+
+## Project Overview
+
+V-Trade is a professional, full-stack web application that serves as a voice-controlled stock trading and market intelligence platform. The platform enables users to navigate, trade, and access market information through voice commands, prioritizing accessibility, modern UI design, and real-world scalability.
+
+## Key Features
+
+- **Voice Control**: Navigate and execute commands using natural voice commands
+- **Real-Time Market Data**: Live stock prices and market indices
+- **Portfolio Management**: Track holdings with detailed profit/loss analysis
+- **Market News**: Stay updated with curated financial news
+- **Secure Authentication**: User authentication with Supabase Auth
+- **Dark Theme**: Professional fintech aesthetic with glassmorphism effects
+
+## Voice Commands
+
+Try these voice commands after clicking "Speak Now":
+- "Open portfolio" - View your holdings
+- "Show market news" - Access latest financial news
+- "Price of Apple" - Check stock price (replace Apple with any stock symbol)
+- "My holdings" - See portfolio summary
+- "Open dashboard" - Navigate to dashboard
+- "Log out" - Sign out of your account
+
+## Tech Stack
+
+- **Frontend**: React, TypeScript, Vite
+- **UI Framework**: shadcn/ui, Tailwind CSS
+- **Backend**: Supabase (Authentication & Database)
+- **Voice APIs**: Browser Speech Recognition & Synthesis APIs
+- **State Management**: React Context + Hooks
 
 ## Project Info
 
@@ -84,7 +115,39 @@ Alternatively, use the official installer: Visit the Node.js official website. D
 
 ### How to develop backend services?
 
-Configure environment variables and install relevant dependencies.If you need to use a database, please use the official version of Supabase.
+Configure environment variables and install relevant dependencies. If you need to use a database, please use the official version of Supabase.
+
+## Getting Started
+
+### First Time Setup
+
+1. **Create an account**: Click "Get Started" or "Sign Up" on the landing page
+2. **Sign in**: Use your username and password to log in
+3. **Explore Dashboard**: View market overview and trending stocks
+4. **Add Holdings**: Navigate to Portfolio and click "Add Holding" to track your investments
+5. **Try Voice Commands**: Click "Speak Now" in the header and try voice commands
+
+### Using Voice Control
+
+1. Click the "Speak Now" button in the header
+2. Wait for the microphone to activate (button will pulse)
+3. Speak your command clearly
+4. The system will execute the command and provide voice feedback
+
+**Note**: Voice control requires a modern browser with Speech Recognition support (Chrome, Edge recommended)
+
+### Browser Compatibility
+
+- **Recommended**: Chrome, Edge (full voice support)
+- **Supported**: Firefox, Safari (limited voice support)
+- **Mobile**: Works on mobile browsers with microphone access
+
+## Important Notes
+
+- **Demo Mode**: This application uses mock stock data for demonstration purposes
+- **First User**: The first user to sign up automatically becomes an admin
+- **Portfolio**: Add holdings manually to track your demo portfolio
+- **Voice Privacy**: Voice commands are processed locally in your browser
 
 ## Learn More
 

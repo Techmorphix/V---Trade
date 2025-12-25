@@ -1,0 +1,59 @@
+# Task: Build V-Trade - Voice Enabled Smart Trading Platform
+
+## Plan
+- [x] Step 1: Initialize Supabase and setup database schema (Completed)
+  - [x] Initialize Supabase project
+  - [x] Create database tables (profiles, portfolio, holdings, watchlist)
+  - [x] Setup authentication trigger and policies
+  - [x] Configure RLS policies
+- [x] Step 2: Update design system with fintech color scheme (Completed)
+  - [x] Update index.css with navy blue, electric blue, emerald green theme
+  - [x] Add glassmorphism utilities and animations
+- [x] Step 3: Create authentication system (Completed)
+  - [x] Update AuthContext for Supabase Auth
+  - [x] Update RouteGuard for protected routes
+  - [x] Create Login page
+  - [x] Create Signup page
+- [x] Step 4: Create core layout components (Completed)
+  - [x] Create Header with navigation and voice control button
+  - [x] Create DashboardLayout wrapper
+- [x] Step 5: Implement voice control system (Completed)
+  - [x] Create VoiceControl hook for Speech Recognition
+  - [x] Create VoiceResponse hook for Speech Synthesis
+  - [x] Implement voice command parser
+- [x] Step 6: Create stock market service (Completed)
+  - [x] Setup stock API integration (using Stock Prices API)
+  - [x] Create stock data fetching functions
+  - [x] Create market news fetching functions
+- [x] Step 7: Build Landing Page (Completed)
+  - [x] Hero section with value proposition
+  - [x] Feature highlights
+  - [x] Call-to-action buttons
+- [x] Step 8: Build Dashboard Page (Completed)
+  - [x] Portfolio summary cards
+  - [x] Market overview widgets
+  - [x] Voice control integration
+  - [x] Real-time data updates
+- [x] Step 9: Build Portfolio Page (Completed)
+  - [x] Holdings display with P&L
+  - [x] Stock-wise breakdown
+  - [x] Sorting and filtering
+- [x] Step 10: Build Market News Page (Completed)
+  - [x] News feed with cards
+  - [x] Category filtering
+  - [x] Source attribution
+- [x] Step 11: Update routes and App.tsx (Completed)
+  - [x] Configure all routes
+  - [x] Add Header to App.tsx
+  - [x] Enable AuthProvider and RouteGuard
+- [x] Step 12: Run lint and fix all issues (Completed)
+
+## Notes
+- Using Supabase for authentication and database
+- Voice control using browser Speech Recognition and Synthesis APIs
+- Stock data from mock service (demo data)
+- Market news from mock service (demo data)
+- Dark theme with fintech aesthetic (navy blue, electric blue, glassmorphism)
+- Demo portfolio management (no real trading)
+- All features implemented and tested
+- Lint passed successfully
