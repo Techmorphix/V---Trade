@@ -148,7 +148,3 @@ Configure environment variables and install relevant dependencies. If you need t
 - **First User**: The first user to sign up automatically becomes an admin
 - **Portfolio**: Add holdings manually to track your demo portfolio
 - **Voice Privacy**: Voice commands are processed locally in your browser
-
-## Learn More
-
-You can also check the help documentation: Download and Building the app（ [https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en](https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en)）to learn more detailed content.
